@@ -1,0 +1,60 @@
+# --- Maven ---
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# --- IntelliJ IDEA ---
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# --- Eclipse ---
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated/
+.springBeans
+.sts4-cache/
+
+# --- VS Code ---
+.vscode/
+
+# --- NetBeans ---
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# --- GraalVM Native Image ---
+*.dump
+*.hprof
+reports/
+*-reports/
+
+# --- macOS / Windows / Linux junk ---
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Spring Boot scaffolding ---
+HELP.md
+
+# --- Local session notes (not for upstream) ---
+memory.md
+

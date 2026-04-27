@@ -17,7 +17,7 @@
 	<name>native-test-app</name>
 
 	<properties>
-		<java.version>25</java.version>
+		<java.version>17</java.version>
 		<spring-data-redis.version>reactor-optional-native-SNAPSHOT</spring-data-redis.version>
 		<lettuce.version>reactor-optional-native-SNAPSHOT</lettuce.version>
 	</properties>

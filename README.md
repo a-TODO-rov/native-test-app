@@ -9,10 +9,10 @@ Reactor is made optional (the *reactor-optional* refactor). The actual changes
 are tracked in two PRs — read them to see exactly what was decoupled and
 why:
 
-| Fork | Maven coordinate | Branch | Pull request |
-|---|---|---|---|
-| Spring Data Redis (the POC's main subject) | `com.github.a-TODO-rov:spring-data-redis:reactor-optional-native-SNAPSHOT` | `reactor-optional-native` | **[a-TODO-rov/spring-data-redis#1 — Reactor optional changes in SDR](https://github.com/a-TODO-rov/spring-data-redis/pull/1)** *(+303 / −57, 18 files)* |
-| Lettuce (consumed transitively by SDR's Lettuce connector) | `com.github.a-TODO-rov:lettuce:reactor-optional-native-SNAPSHOT` | `reactor-optional-native` | **[a-TODO-rov/lettuce#2 — Reactor optional changes in Lettuce](https://github.com/a-TODO-rov/lettuce/pull/2)** *(+2475 / −648, 83 files)* |
+| Fork | Maven coordinate | Branch | Pull request                                                                                                                                            |
+|---|---|---|---------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Spring Data Redis (the POC's main subject) | `com.github.a-TODO-rov:spring-data-redis:reactor-optional-native-SNAPSHOT` | `reactor-optional-native` | **[a-TODO-rov/spring-data-redis#1 — Reactor optional changes in SDR](https://github.com/a-TODO-rov/spring-data-redis/pull/2)** *(+303 / −57, 18 files)* |
+| Lettuce (consumed transitively by SDR's Lettuce connector) | `com.github.a-TODO-rov:lettuce:reactor-optional-native-SNAPSHOT` | `reactor-optional-native` | **[a-TODO-rov/lettuce#2 — Reactor optional changes in Lettuce](https://github.com/a-TODO-rov/lettuce/pull/2)** *(+2475 / −648, 83 files)*               |
 
 Successful execution (26/26 scenarios, no `reactor-core` on the classpath) is
 the proof point that the changes in those PRs do not regress the imperative

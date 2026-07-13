@@ -11,8 +11,8 @@ why:
 
 | Fork | Maven coordinate | Branch | Pull request                                                                                                                                            |
 |---|---|---|---------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Spring Data Redis (the POC's main subject) | `com.github.a-TODO-rov:spring-data-redis:reactor-optional-native-SNAPSHOT` | `reactor-optional-native` | **[a-TODO-rov/spring-data-redis#1 — Reactor optional changes in SDR](https://github.com/a-TODO-rov/spring-data-redis/pull/2)** *(+303 / −57, 18 files)* |
-| Lettuce (consumed transitively by SDR's Lettuce connector) | `com.github.a-TODO-rov:lettuce:reactor-optional-native-SNAPSHOT` | `reactor-optional-native` | **[a-TODO-rov/lettuce#2 — Reactor optional changes in Lettuce](https://github.com/a-TODO-rov/lettuce/pull/2)** *(+2475 / −648, 83 files)*               |
+| Spring Data Redis (the POC's main subject) | `com.github.a-TODO-rov:spring-data-redis:sdr-with-lettuce-8-pre-SNAPSHOT` | `sdr-with-lettuce-8-pre` | **[a-TODO-rov/spring-data-redis#3 — Sdr with lettuce 8 pre](https://github.com/a-TODO-rov/spring-data-redis/pull/3)** |
+| Lettuce (consumed transitively by SDR's Lettuce connector) | `com.github.a-TODO-rov:lettuce:feature~reactor-optional-1b-SNAPSHOT` | `feature/reactor-optional-1b` | **[a-TODO-rov/lettuce#3 — Make Reactor optional dependency as part of 8.0 release](https://github.com/a-TODO-rov/lettuce/pull/3)** |
 
 Successful execution (26/26 scenarios, no `reactor-core` on the classpath) is
 the proof point that the changes in those PRs do not regress the imperative
@@ -48,8 +48,8 @@ mvn dependency:tree | grep -iE ":reactor-|reactor-core|reactor-pool|spring-data-
 Expected output (exactly two lines, both forks, zero `reactor-*` artifacts):
 
 ```
-[INFO] +- com.github.a-TODO-rov:spring-data-redis:jar:reactor-optional-native-SNAPSHOT:compile
-[INFO] \- com.github.a-TODO-rov:lettuce:jar:reactor-optional-native-SNAPSHOT:compile
+[INFO] +- com.github.a-TODO-rov:spring-data-redis:jar:sdr-with-lettuce-8-pre-SNAPSHOT:compile
+[INFO] \- com.github.a-TODO-rov:lettuce:jar:feature~reactor-optional-1b-SNAPSHOT:compile
 ```
 
 Any `io.projectreactor:reactor-core` or `io.projectreactor:reactor-pool` line

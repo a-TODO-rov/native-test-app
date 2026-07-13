@@ -18,8 +18,8 @@
 
 	<properties>
 		<java.version>17</java.version>
-		<spring-data-redis.version>reactor-optional-native-SNAPSHOT</spring-data-redis.version>
-		<lettuce.version>reactor-optional-native-SNAPSHOT</lettuce.version>
+		<spring-data-redis.version>sdr-with-lettuce-8-pre-SNAPSHOT</spring-data-redis.version>
+		<lettuce.version>feature~reactor-optional-1b-SNAPSHOT</lettuce.version>
 	</properties>
 
 	<dependencies>

@@ -11,7 +11,7 @@ why:
 
 | Fork | Maven coordinate | Branch | Pull request                                                                                                                                            |
 |---|---|---|---------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Spring Data Redis (the POC's main subject) | `com.github.a-TODO-rov:spring-data-redis:sdr-with-lettuce-8-pre-SNAPSHOT` | `sdr-with-lettuce-8-pre` | **[a-TODO-rov/spring-data-redis#3 — Sdr with lettuce 8 pre](https://github.com/a-TODO-rov/spring-data-redis/pull/3)** |
+| Spring Data Redis (the POC's main subject) | `com.github.a-TODO-rov:spring-data-redis:sdr-with-lettuce-8-pre-SNAPSHOT` | `sdr-with-lettuce-8-pre` | **[a-TODO-rov/spring-data-redis#4 — Sdr with lettuce 8 pre](https://github.com/a-TODO-rov/spring-data-redis/pull/4)** |
 | Lettuce (consumed transitively by SDR's Lettuce connector) | `com.github.a-TODO-rov:lettuce:feature~reactor-optional-1b-SNAPSHOT` | `feature/reactor-optional-1b` | **[a-TODO-rov/lettuce#3 — Make Reactor optional dependency as part of 8.0 release](https://github.com/a-TODO-rov/lettuce/pull/3)** |
 
 Successful execution (26/26 scenarios, no `reactor-core` on the classpath) is
